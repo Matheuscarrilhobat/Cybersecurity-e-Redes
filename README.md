@@ -23,3 +23,5 @@ Bandwidth - um programa capaz de monitorar largura de banda utilizada por um com
 Image readable - um programa capaz de tornar uma imagem mais legivel usando CV2 com threshholds binarios ou adaptativos
 
 facedetection - um programa capaz de detectar rostos atraves de um webcam
+
+Color Extractor - um programa capaz de extrair e mostrar as cores principais de uma imagem
